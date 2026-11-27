@@ -1,4 +1,4 @@
-# useimmensity-com
+# Immensity
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,5 +64,141 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-useimmensity-com is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://useimmensity.com/
+Immensity provides a platform that helps software engineers turn recurring problems into focused MVPs, using evidence-based analysis and AI-assisted coding agents. The service guides users through problem discovery, analysis, and rapid build phases, delivering a ready-to-ship project in a short sprint.
+
+**Areas:** AI · Platform · MVP · SoftwareEngineering · Automation · ProjectManagement
+
+## Immensity on APIs.io
+
+Everything profiled for Immensity is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/useimmensity-com/](https://apis.io/providers/useimmensity-com/)** — or go straight to one of the APIs or properties below.
+
+### APIs (11)
+
+- [Immensity Accounts API](https://apis.io/apis/useimmensity-com/useimmensity-com-accounts-api/) — The accounts API from Immensity, for accounts.
+- [Immensity Clusters API](https://apis.io/apis/useimmensity-com/useimmensity-com-clusters-api/) — The clusters API from Immensity, for clusters.
+- [Immensity Health API](https://apis.io/apis/useimmensity-com/useimmensity-com-health-api/) — The Health API from Immensity, for health.
+- [Immensity Ide API](https://apis.io/apis/useimmensity-com/useimmensity-com-ide-api/) — The ide API from Immensity, for ide.
+- [Immensity MCP OAUTH API](https://apis.io/apis/useimmensity-com/useimmensity-com-mcp-oauth-api/) — The mcp-oauth API from Immensity, for mcp-oauth.
+- [Immensity Pipeline API](https://apis.io/apis/useimmensity-com/useimmensity-com-pipeline-api/) — The pipeline API from Immensity, for pipeline.
+- [Immensity Problems API](https://apis.io/apis/useimmensity-com/useimmensity-com-problems-api/) — The problems API from Immensity, for problems.
+- [Immensity Ready API](https://apis.io/apis/useimmensity-com/useimmensity-com-ready-api/) — The Ready API from Immensity, for ready.
+- [Immensity Search API](https://apis.io/apis/useimmensity-com/useimmensity-com-search-api/) — The search API from Immensity, for search.
+- [Immensity Signal API](https://apis.io/apis/useimmensity-com/useimmensity-com-signal-api/) — The signal API from Immensity, for signal.
+- [Immensity Solution API](https://apis.io/apis/useimmensity-com/useimmensity-com-solution-api/) — The solution API from Immensity, for solution.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Immensity Agentic Access](https://apis.io/agentic-access/useimmensity-com/useimmensity-com-agentic-access/)
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [ClusterSearchQuery](https://apis.io/schemas/useimmensity-com/useimmensity-com-cluster-search-query/)
+- [SearchAgentResponse](https://apis.io/schemas/useimmensity-com/useimmensity-com-search-agent-response/)
+- [SearchInterpretationResponse](https://apis.io/schemas/useimmensity-com/useimmensity-com-search-interpretation-response/)
+- [SearchSessionDetail](https://apis.io/schemas/useimmensity-com/useimmensity-com-search-session-detail/)
+- [SignalCaseDocument](https://apis.io/schemas/useimmensity-com/useimmensity-com-signal-case-document/)
+- [SolutionCaseDocument](https://apis.io/schemas/useimmensity-com/useimmensity-com-solution-case-document/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Useimmensity Com Context](https://apis.io/jsonld/useimmensity-com/useimmensity-com-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Immensity API Rules](https://apis.io/rules/useimmensity-com/useimmensity-com-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Immensity Authentication](https://apis.io/security/useimmensity-com/useimmensity-com-authentication/)
+- [Immensity Domain Security](https://apis.io/security/useimmensity-com/useimmensity-com-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Immensity Plans Pricing](https://apis.io/plans/useimmensity-com/useimmensity-com-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://useimmensity.com/)
+- [Documentation](https://www.useimmensity.com/docs)
+- [Getting started](https://useimmensity.com/docs/quickstart)
+- [Pricing](https://www.useimmensity.com/pricing)
+- [Terms of service](https://www.useimmensity.com/legal/terms)
+- [Privacy policy](https://www.useimmensity.com/legal/privacy)
+
+## API Evangelist rating
+
+**Kin Score 50.0** — developing · rubric 0.30.0 · scored 2026-11-27
+
+| Facet | Score |
+|---|---|
+| Discoverability | 66.1 |
+| Contract quality | 61.2 |
+| Contract governance | 79.1 |
+| Operational transparency | 0.0 |
+| Developer ergonomics | 39.8 |
+| Access clarity | 51.5 |
+
+**Agent readiness 46.9** — agent-ready (gated down from agent-native)
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | — |
+| Error Semantics | verified |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | unknown |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | partial |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+
+**Regulatory alignment 17.3** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/useimmensity-com/](https://apis.io/providers/useimmensity-com/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Immensity: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/useimmensity-com/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
